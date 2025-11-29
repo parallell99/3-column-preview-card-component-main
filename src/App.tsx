@@ -6,7 +6,7 @@ import "./App.css";
 function App() {
   return (
     <>
-      <div className="container w-full max-w-[375px] mx-auto min-h-screen flex flex-col justify-center items-center z-20 xl:max-w-[900px] ">
+      <div className="container w-full max-w-[375px] mx-auto min-h-screen flex flex-col justify-center items-center z-20 min-[1440px]:max-w-[900px] ">
         <div className="main  max-[375]:mt-10 mr-10 ml-10 min-[1440px]:flex min-[1440px]:flex-row min-[1440px]:h-110">
           <div className="box1 flex flex-col bg-[#e38826ff]  rounded-t-lg pt-10 pr-10 pl-10 pb-10 min-[1440px]:rounded-l-lg min-[1440px]:rounded-t-none">
             <img className="img w-15 pb-10" src={sedan} alt="sedan" />
